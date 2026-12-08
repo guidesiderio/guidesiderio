@@ -33,11 +33,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 08/12/2026 banco-de-horas-intranet: Licença MIT e imagens do README com o passo 3 novo; 08/12/2026 banco-de-horas-intranet: Prepara o repositório para ficar público: lote manual e cadastro fechado; 07/12/2026 banco-de-horas-intranet: Teste da intranet exige a página de login e repescagem reabre a conexão; 06/12/2026 banco-de-horas-intranet: Troca a Sandbox que sai por IP bloqueado pela intranet; 06/12/2026 banco-de-horas-intranet: Lote pede sempre o teto de minutos da Sandbox" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 08/12/2026 banco-de-horas-intranet: AGENTS.md: projeto novo da Vercel e onde ficam os segredos; 08/12/2026 banco-de-horas-intranet: Senha cifrada com outra CHAVE_CIFRA não derruba o login; 08/12/2026 banco-de-horas-intranet: Licença MIT e imagens do README com o passo 3 novo; 08/12/2026 banco-de-horas-intranet: Prepara o repositório para ficar público: lote manual e cadastro fechado; 07/12/2026 banco-de-horas-intranet: Teste da intranet exige a página de login e repescagem reabre a conexão" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 706 contribuições no ano, 11 repositórios públicos, 7 linguagens, 21 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 711 contribuições no ano, 11 repositórios públicos, 7 linguagens, 21 ferramentas" />
 </p>
 
 <p align="center">
