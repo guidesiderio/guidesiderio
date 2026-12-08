@@ -14,29 +14,30 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/pipeline_weather"><img src="profile/projeto-1.svg" width="49%" alt="pipeline_weather: Pipeline ETL que coleta o clima atual de Teresina-PI na API da OpenWeatherMap, normaliza a resposta em formato tabular e carrega o resultado em um Postgres gerenciado no Neon. (Python, último commit em nov/2026)" /></a>
-<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-2.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em nov/2026)" /></a>
+<a href="https://github.com/guidesiderio/banco-de-horas-intranet"><img src="profile/projeto-1.svg" width="49%" alt="banco-de-horas-intranet: Recalcula o banco de horas de estagiário do TJ-PI sem o limite diário de 5h da intranet. FastAPI, Playwright, Vercel Sandbox e Neon. (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/pipeline_weather"><img src="profile/projeto-2.svg" width="49%" alt="pipeline_weather: Pipeline ETL que coleta o clima atual de Teresina-PI na API da OpenWeatherMap, normaliza a resposta em formato tabular e carrega o resultado em um Postgres gerenciado no Neon. (Python, último commit em nov/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi"><img src="profile/projeto-3.svg" width="49%" alt="estagio-supervisionado-cc-ufpi: Landing page informativa da disciplina Estágio Supervisionado — CC/UFPI (HTML, último commit em nov/2026)" /></a>
-<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-4.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
+<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-3.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em nov/2026)" /></a>
+<a href="https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi"><img src="profile/projeto-4.svg" width="49%" alt="estagio-supervisionado-cc-ufpi: Landing page informativa da disciplina Estágio Supervisionado — CC/UFPI (HTML, último commit em nov/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-5.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em mar/2026)" /></a>
+<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-5.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
+<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-6.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em mar/2026)" /></a>
 </p>
 
 <p align="center">
-<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: Python, HTML, CSS, JavaScript, TypeScript, SQL, Docker, Pandas, PostgreSQL, Requests, SQLAlchemy, Vercel, Airflow, AWS, Django, Jupyter, LangChain, Matplotlib, Neon, NumPy, pytest, Qlik Sense, Streamlit" />
+<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: Python, HTML, CSS, JavaScript, SQL, Shell, TypeScript, PostgreSQL, Docker, Pandas, Vercel, pytest, Requests, SQLAlchemy, Airflow, AWS, BeautifulSoup, Django, FastAPI, HTTPX, Jupyter, LangChain, Matplotlib, Neon, NumPy, Playwright, Qlik Sense, Streamlit" />
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 25/11/2026 pipeline_weather: Move as skills do projeto para .agents/skills, lidas pelo Antigravity; 25/11/2026 maleta-digital-da-fiscalizacao: Troca o CLAUDE.md pelo AGENTS.md e expõe .agents/skills ao Claude Code; 18/11/2026 estagio-supervisionado-cc-ufpi: refactor: migrar o site para Eleventy; 18/09/2026 pipeline_weather: Remove DATABASE_URL from .env.exemple; 17/09/2026 pipeline_weather: Corrige achados da revisao final do branch airflow-orquestracao" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 08/12/2026 banco-de-horas-intranet: Licença MIT e imagens do README com o passo 3 novo; 08/12/2026 banco-de-horas-intranet: Prepara o repositório para ficar público: lote manual e cadastro fechado; 07/12/2026 banco-de-horas-intranet: Teste da intranet exige a página de login e repescagem reabre a conexão; 06/12/2026 banco-de-horas-intranet: Troca a Sandbox que sai por IP bloqueado pela intranet; 06/12/2026 banco-de-horas-intranet: Lote pede sempre o teto de minutos da Sandbox" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 715 contribuições no ano, 10 repositórios públicos, 6 linguagens, 17 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 706 contribuições no ano, 11 repositórios públicos, 7 linguagens, 21 ferramentas" />
 </p>
 
 <p align="center">
