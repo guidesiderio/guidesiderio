@@ -5,7 +5,7 @@ vêm da API do GitHub. Para mudar a apresentação, edite a bio do perfil; para
 um projeto aparecer, basta ele ser público e ter commit nos últimos 12 meses.
 
 Uso: GITHUB_TOKEN=... python scripts/gerar_readme.py [usuario]
-Só usa a biblioteca padrão do Python.
+Dependências: fonttools e brotli (para embutir as fontes nos SVGs).
 """
 
 from __future__ import annotations
@@ -22,6 +22,9 @@ import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import visual  # noqa: E402  (desenha os blocos em SVG; precisa de fonttools e brotli)
 
 USUARIO = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("GITHUB_REPOSITORY_OWNER", "guidesiderio")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -230,6 +233,24 @@ def ultimos_commits(repos: list[dict]) -> list[dict]:
     return commits[:MAX_COMMITS]
 
 
+def contribuicoes_no_ultimo_ano() -> int | None:
+    """Total do gráfico de contribuições (GraphQL). None se a consulta falhar."""
+    consulta = json.dumps({
+        "query": "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions}}}}",
+        "variables": {"u": USUARIO},
+    }).encode()
+    pedido = urllib.request.Request(f"{API}/graphql", data=consulta, method="POST", headers={
+        "User-Agent": "readme-automatico", "Content-Type": "application/json",
+        **({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {}),
+    })
+    try:
+        with urllib.request.urlopen(pedido, timeout=30) as resposta:
+            dados = json.loads(resposta.read())
+        return dados["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+    except (urllib.error.URLError, TimeoutError, KeyError, TypeError):
+        return None
+
+
 def montar_readme() -> str:
     perfil = chamar(f"/users/{USUARIO}")
     repos = chamar(f"/users/{USUARIO}/repos?per_page=100&type=owner&sort=pushed")
@@ -275,62 +296,109 @@ def montar_readme() -> str:
 
     commits = ultimos_commits(ativos)
 
-    # Montagem
+    total_contribuicoes = contribuicoes_no_ultimo_ano()
+
+    # Imagens ---------------------------------------------------------------
+    pasta = RAIZ / "profile"
+    pasta.mkdir(exist_ok=True)
+    for antigo in list(pasta.glob("projeto-*.svg")) + list(pasta.glob("link-*.svg")):
+        antigo.unlink()
+    for obsoleto in ("stats.svg", "top-langs.svg"):
+        (pasta / obsoleto).unlink(missing_ok=True)
+
     nome = perfil.get("name") or USUARIO
-    linhas = ['<div align="center">', "", f"# {nome}", ""]
-    if perfil.get("bio"):
-        linhas += [perfil["bio"].strip(), ""]
+    bio = (perfil.get("bio") or "").strip()
     detalhes = [x for x in (perfil.get("location"), perfil.get("company")) if x]
-    if detalhes:
-        linhas += [" · ".join(detalhes), ""]
+    visual.cabecalho(pasta / "cabecalho.svg", nome, bio, detalhes)
+
     links = []
     blog = (perfil.get("blog") or "").strip()
     if blog:
         if not blog.startswith("http"):
             blog = "https://" + blog
-        rotulo = "LinkedIn" if "linkedin.com" in blog else "Site"
-        links.append(f"[{rotulo}]({blog})")
+        links.append(("LinkedIn" if "linkedin.com" in blog else "Site", blog))
     for conta in chamar(f"/users/{USUARIO}/social_accounts") or []:
         if conta["url"].rstrip("/") != blog.rstrip("/"):
-            links.append(f"[{conta['provider'].capitalize()}]({conta['url']})")
+            links.append((conta["provider"].capitalize(), conta["url"]))
     if perfil.get("email"):
-        links.append(f"[E-mail](mailto:{perfil['email']})")
-    if links:
-        linhas += [" · ".join(links), ""]
-    linhas += ["</div>", ""]
+        links.append(("E-mail", f"mailto:{perfil['email']}"))
+    for i, (rotulo, _) in enumerate(links, 1):
+        visual.botao(pasta / f"link-{i}.svg", rotulo)
+
+    secoes = []  # (numero, chave) na ordem em que aparecem
+    def proximo() -> str:
+        return f"{len(secoes) + 1:02d}"
 
     if projetos:
-        linhas += ["## Projetos recentes", "", "| Projeto | Descrição | Linguagem | Último commit |", "|---|---|---|---|"]
-        for p in projetos:
-            descricao = p["descricao"].replace("|", "\\|")
-            linhas.append(f"| [{p['nome']}]({p['url']}) | {descricao} | {p['linguagem']} | {p['atualizado']} |")
-        linhas.append("")
-
+        numero = proximo()
+        secoes.append((numero, "projetos"))
+        visual.secao(pasta / "secao-projetos.svg", numero, "Projetos recentes")
+        for i, p in enumerate(projetos, 1):
+            visual.projeto(pasta / f"projeto-{i}.svg", i - 1, p["nome"], p["descricao"], p["linguagem"], p["atualizado"])
     if linguagens or ferramentas:
-        linhas += ["## Tecnologias nos meus repositórios", ""]
-        if linguagens:
-            linhas += [f"**Linguagens:** {' · '.join(linguagens)}", ""]
-        if ferramentas:
-            linhas += [f"**Bibliotecas e ferramentas:** {' · '.join(ferramentas)}", ""]
-
+        numero = proximo()
+        secoes.append((numero, "tecnologias"))
+        visual.tecnologias(pasta / "tecnologias.svg", numero, linguagens, ferramentas)
     if commits:
-        linhas += ["## Últimos commits públicos", ""]
-        for c in commits:
-            linhas.append(f"- {c['data']} · [{c['repo']}]({c['url_repo']}) · [{c['mensagem']}]({c['url']})")
-        linhas.append("")
+        numero = proximo()
+        secoes.append((numero, "commits"))
+        visual.commits(pasta / "commits.svg", numero, commits)
+    valores = []
+    if total_contribuicoes is not None:
+        valores.append((str(total_contribuicoes), "contribuições no ano"))
+    valores += [
+        (str(perfil.get("public_repos", 0)), "repositórios públicos"),
+        (str(len(linguagens)), "linguagens"),
+        (str(len(ferramentas)), "ferramentas"),
+    ]
+    numero = proximo()
+    secoes.append((numero, "numeros"))
+    visual.numeros(pasta / "numeros.svg", numero, valores)
 
+    # README ----------------------------------------------------------------
+    def imagem(arquivo: str, alt: str, largura: str = "100%") -> str:
+        alt = alt.replace('"', "'")
+        return f'<img src="profile/{arquivo}" width="{largura}" alt="{alt}" />'
+
+    perfil_url = f"https://github.com/{USUARIO}"
+    linhas = [
+        "<!-- Gerado por scripts/gerar_readme.py. Não edite à mão: o Action reescreve este arquivo todo dia. -->",
+        "",
+        '<p align="center">',
+        imagem("cabecalho.svg", f"{nome}. {bio}"),
+        "</p>",
+        "",
+    ]
+    if links:
+        botoes = [f'<a href="{url}"><img src="profile/link-{i}.svg" height="44" alt="{rotulo}" /></a>'
+                  for i, (rotulo, url) in enumerate(links, 1)]
+        linhas += ['<p align="center">', "\n".join(botoes), "</p>", ""]
+    for _, chave in secoes:
+        if chave == "projetos":
+            linhas += ['<p align="center">', imagem("secao-projetos.svg", "Projetos recentes"), "</p>", ""]
+            for i in range(0, len(projetos), 2):
+                par = []
+                for j, p in enumerate(projetos[i:i + 2], i + 1):
+                    alt = f"{p['nome']}: {p['descricao']} ({p['linguagem']}, último commit em {p['atualizado']})"
+                    par.append(f'<a href="{p["url"]}">{imagem(f"projeto-{j}.svg", alt, "49%")}</a>')
+                linhas += ['<p align="center">', "\n".join(par), "</p>", ""]
+        elif chave == "tecnologias":
+            alt = "Tecnologias nos meus repositórios: " + ", ".join(linguagens + ferramentas)
+            linhas += ['<p align="center">', imagem("tecnologias.svg", alt), "</p>", ""]
+        elif chave == "commits":
+            alt = "Últimos commits públicos: " + "; ".join(f"{c['data']} {c['repo']}: {c['mensagem']}" for c in commits)
+            linhas += ['<p align="center">', f'<a href="{perfil_url}?tab=repositories">{imagem("commits.svg", alt)}</a>', "</p>", ""]
+        elif chave == "numeros":
+            alt = "Em números: " + ", ".join(f"{v} {r}" for v, r in valores)
+            linhas += ['<p align="center">', imagem("numeros.svg", alt), "</p>", ""]
     linhas += [
-        "## Atividade", "",
-        '<div align="center">', "",
-        '<img height="165" src="profile/stats.svg" />',
-        '<img height="165" src="profile/top-langs.svg" />', "",
+        '<p align="center">',
         "<picture>",
         '  <source media="(prefers-color-scheme: dark)" srcset="profile/github-contribution-grid-snake-dark.svg" />',
         '  <source media="(prefers-color-scheme: light)" srcset="profile/github-contribution-grid-snake.svg" />',
-        '  <img alt="Cobrinha comendo o gráfico de contribuições" src="profile/github-contribution-grid-snake.svg" />',
-        "</picture>", "",
-        "</div>", "",
-        "<sub>Este README se atualiza sozinho uma vez por dia, a partir do meu perfil e dos meus repositórios públicos.</sub>",
+        '  <img alt="Cobrinha comendo o gráfico de contribuições" src="profile/github-contribution-grid-snake.svg" width="100%" />',
+        "</picture>",
+        "</p>",
         "",
     ]
     return "\n".join(linhas)
