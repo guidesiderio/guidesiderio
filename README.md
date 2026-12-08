@@ -1,7 +1,7 @@
 <!-- Gerado por scripts/gerar_readme.py. Não edite à mão: o Action reescreve este arquivo todo dia. -->
 
 <p align="center">
-<img src="profile/cabecalho.svg" width="100%" alt="Guilherme Desidério. Engenharia de Dados · BI/Dados no TJ-PI · Ciência da Computação (UFPI) | PostgreSQL, Python, Airflow, Qlik Sense" />
+<img src="profile/cabecalho.svg" width="100%" alt="Guilherme Desidério. Engenheiro de Dados | SQL | Python | Airflow | Postgres | IA" />
 </p>
 
 <p align="center">
