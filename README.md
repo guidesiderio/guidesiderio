@@ -68,4 +68,14 @@ Trabalho com dados no setor público, no Tribunal de Justiça do Piauí, onde co
 
 </div>
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/github-contribution-grid-snake.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="profile/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
 ---

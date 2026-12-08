@@ -11,6 +11,8 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+
       # Docker-based action — no Node.js runtime, zero deprecation warnings
       - uses: Platane/snk@v3
         with:
@@ -19,16 +21,13 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Deploy to output branch
+      - name: Commit snake SVGs
         run: |
-          mkdir deploy
-          cp dist/*.svg deploy/
-          cd deploy
-          git init -b output
+          cp dist/*.svg profile/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .
-          git commit -m "update snake SVGs"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" output
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          git add profile/*.svg
+          git commit -m "Update snake SVGs" || exit 0
+          # readme-stats.yml runs at the same time and also pushes to main
+          git pull --rebase
+          git push
