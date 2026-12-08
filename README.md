@@ -1,74 +1,45 @@
 <div align="center">
 
-# Olá, sou o Guilherme 👋
+# Guilherme Desidério
 
-**Engenharia de Dados** · Analista de Dados & BI · Estudante de Ciência da Computação na UFPI
+Engenharia de Dados · BI/Dados no TJ-PI · Ciência da Computação (UFPI) | PostgreSQL, Python, Airflow, Qlik Sense
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:guilhermedesiderio23@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guidesiderio/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://guidesiderio.github.io)
+Piauí, Teresina, Brasil · UFPI
 
-</div>
-
-Trabalho com dados no setor público, no Tribunal de Justiça do Piauí, onde construo painéis em Qlik Sense sobre dados de processos judiciais e cuido da camada que fica embaixo deles: extração em PostgreSQL, saneamento, modelagem e carga. Nos repositórios deste perfil você encontra pipelines: orquestração com Airflow, ingestão via API e ETL em Python. Minha direção é engenharia de dados, com estudo contínuo em SQL, Python e computação em nuvem.
-
-## Projetos
-
-| Projeto | Descrição |
-|---|---|
-| [pipeline_weather](https://github.com/guidesiderio/pipeline_weather) | Pipeline de ETL orquestrado em Airflow: ingestão da API do OpenWeatherMap, normalização de JSON aninhado em 22 colunas e carga idempotente em PostgreSQL (Neon) |
-| [docker-data-project](https://github.com/guidesiderio/docker-data-project) | ETL com Python, Pandas, PostgreSQL e Docker |
-| [Multi-agent-ACL](https://github.com/guidesiderio/Multi-agent-ACL) | Sistema multiagente em LangChain: um agente orquestrador delega pesquisas na web a subagentes e consolida os resultados em um plano final |
-
-## Stack
-
-**Dados & Engenharia**
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=database&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Qlik Sense](https://img.shields.io/badge/Qlik_Sense-009848?style=flat-square)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/guidesiderio/) · [E-mail](mailto:guilhermedesiderio23@gmail.com)
 
 </div>
 
-**Infraestrutura & Ferramentas**
+## Projetos recentes
+
+| Projeto | Descrição | Linguagem | Último commit |
+|---|---|---|---|
+| [pipeline_weather](https://github.com/guidesiderio/pipeline_weather) | Pipeline ETL que coleta o clima atual de Teresina-PI na API da OpenWeatherMap, normaliza a resposta em formato tabular e carrega o resultado em um Postgres gerenciado no Neon. | Python | nov/2026 |
+| [maleta-digital-da-fiscalizacao](https://github.com/guidesiderio/maleta-digital-da-fiscalizacao) | Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos | CSS | nov/2026 |
+| [estagio-supervisionado-cc-ufpi](https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi) | Landing page informativa da disciplina Estágio Supervisionado — CC/UFPI | HTML | nov/2026 |
+| [Multi-agent-ACL](https://github.com/guidesiderio/Multi-agent-ACL) | Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. | Python | set/2026 |
+| [docker-data-project](https://github.com/guidesiderio/docker-data-project) | Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas | Jupyter Notebook | mar/2026 |
+
+## Tecnologias nos meus repositórios
+
+**Linguagens:** Python · HTML · CSS · JavaScript · TypeScript · SQL
+
+**Bibliotecas e ferramentas:** Docker · Pandas · PostgreSQL · Requests · SQLAlchemy · Vercel · Airflow · AWS · Django · Jupyter · LangChain · Matplotlib · Neon · NumPy · pytest · Qlik Sense · Streamlit
+
+## Últimos commits públicos
+
+- 25/11/2026 · [pipeline_weather](https://github.com/guidesiderio/pipeline_weather) · [Move as skills do projeto para .agents/skills, lidas pelo Antigravity](https://github.com/guidesiderio/pipeline_weather/commit/12cc4a1715456f4f3fe7e1a5442edabb58fb0e3b)
+- 25/11/2026 · [maleta-digital-da-fiscalizacao](https://github.com/guidesiderio/maleta-digital-da-fiscalizacao) · [Troca o CLAUDE.md pelo AGENTS.md e expõe .agents/skills ao Claude Code](https://github.com/guidesiderio/maleta-digital-da-fiscalizacao/commit/8f41689327a770f15caf42a5d21777a849b79daa)
+- 18/11/2026 · [estagio-supervisionado-cc-ufpi](https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi) · [refactor: migrar o site para Eleventy](https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi/commit/c135e5379beff0d4d15a34dbe50a35f3e250b265)
+- 18/09/2026 · [pipeline_weather](https://github.com/guidesiderio/pipeline_weather) · [Remove DATABASE_URL from .env.exemple](https://github.com/guidesiderio/pipeline_weather/commit/366b5ce124493e24d633752a03fffbaba4d3f2cc)
+- 17/09/2026 · [pipeline_weather](https://github.com/guidesiderio/pipeline_weather) · [Corrige achados da revisao final do branch airflow-orquestracao](https://github.com/guidesiderio/pipeline_weather/commit/3968ced49fb211e1ff1b624c9599c59125535a2e)
+
+## Atividade
 
 <div align="center">
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-</div>
-
-**Em estudo**
-
-<div align="center">
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-
-</div>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="profile/stats.svg?v=2" />
-<img height="165" src="profile/top-langs.svg?v=2" />
-
-</div>
-
-<div align="center">
+<img height="165" src="profile/stats.svg" />
+<img height="165" src="profile/top-langs.svg" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/github-contribution-grid-snake-dark.svg" />
@@ -78,4 +49,4 @@ Trabalho com dados no setor público, no Tribunal de Justiça do Piauí, onde co
 
 </div>
 
----
+<sub>Este README se atualiza sozinho uma vez por dia, a partir do meu perfil e dos meus repositórios públicos.</sub>
