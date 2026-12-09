@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 711 contribuições no ano, 11 repositórios públicos, 7 linguagens, 21 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 733 contribuições no ano, 11 repositórios públicos, 7 linguagens, 21 ferramentas" />
 </p>
 
 <p align="center">
