@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/banco-de-horas-intranet"><img src="profile/projeto-1.svg" width="49%" alt="banco-de-horas-intranet: Recalcula o banco de horas de estagiário do TJ-PI sem o limite diário de 5h da intranet. FastAPI, Playwright, Vercel Sandbox e Neon. (Python, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/pipeline_weather"><img src="profile/projeto-2.svg" width="49%" alt="pipeline_weather: Pipeline ETL que coleta o clima atual de Teresina-PI na API da OpenWeatherMap, normaliza a resposta em formato tabular e carrega o resultado em um Postgres gerenciado no Neon. (Python, último commit em nov/2026)" /></a>
+<a href="https://github.com/guidesiderio/pergunte-aos-dados"><img src="profile/projeto-1.svg" width="49%" alt="pergunte-aos-dados: Pergunte aos seus dados em português (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/banco-de-horas-intranet"><img src="profile/projeto-2.svg" width="49%" alt="banco-de-horas-intranet: Recalcula o banco de horas de estagiário do TJ-PI sem o limite diário de 5h da intranet. FastAPI, Playwright, Vercel Sandbox e Neon. (Python, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
@@ -29,15 +29,15 @@
 </p>
 
 <p align="center">
-<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: Python, HTML, CSS, JavaScript, SQL, Shell, TypeScript, PostgreSQL, Docker, Pandas, Vercel, pytest, Requests, SQLAlchemy, Airflow, AWS, BeautifulSoup, Django, FastAPI, HTTPX, Jupyter, LangChain, Matplotlib, Neon, NumPy, Playwright, Qlik Sense, Streamlit" />
+<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: Python, HTML, CSS, JavaScript, SQL, Shell, PostgreSQL, Pandas, pytest, Vercel, Docker, HTTPX, Streamlit, AWS, BeautifulSoup, Django, DuckDB, FastAPI, GitHub Actions, Jupyter, LangChain, Matplotlib, NumPy, OpenAI API, Playwright, Qlik Sense, Requests, SQLAlchemy" />
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 08/12/2026 banco-de-horas-intranet: AGENTS.md: projeto novo da Vercel e onde ficam os segredos; 08/12/2026 banco-de-horas-intranet: Senha cifrada com outra CHAVE_CIFRA não derruba o login; 08/12/2026 banco-de-horas-intranet: Licença MIT e imagens do README com o passo 3 novo; 08/12/2026 banco-de-horas-intranet: Prepara o repositório para ficar público: lote manual e cadastro fechado; 07/12/2026 banco-de-horas-intranet: Teste da intranet exige a página de login e repescagem reabre a conexão" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 11/12/2026 pergunte-aos-dados: Marca o projeto como concluído; 11/12/2026 pergunte-aos-dados: Enxuga o AGENTS.md antes de tornar o repositório público (PRO-13); 11/12/2026 pergunte-aos-dados: Projeto passa a rodar só localmente, sem Streamlit Community Cloud (PRO-20); 11/12/2026 pergunte-aos-dados: Termina a fonte neon: testes do executor Postgres, avaliação e README (PRO-11); 11/12/2026 pergunte-aos-dados: Adiciona ao AGENTS.md o modo Antigravity: Claude especifica e revisa, agy implementa" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 825 contribuições no ano, 11 repositórios públicos, 7 linguagens, 21 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 833 contribuições no ano, 11 repositórios públicos, 6 linguagens, 22 ferramentas" />
 </p>
 
 <p align="center">
