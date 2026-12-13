@@ -14,29 +14,30 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/banco-de-horas-intranet"><img src="profile/projeto-1.svg" width="49%" alt="banco-de-horas-intranet: Recalcula o banco de horas de estagiário do TJ-PI sem o limite diário de 5h da intranet. FastAPI, Playwright, Vercel Sandbox e Neon. (Python, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-2.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em nov/2026)" /></a>
+<a href="https://github.com/guidesiderio/clima-teresina"><img src="profile/projeto-1.svg" width="49%" alt="clima-teresina: Clima de Teresina: histórico do INMET mais coleta contínua (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-2.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi"><img src="profile/projeto-3.svg" width="49%" alt="estagio-supervisionado-cc-ufpi: Landing page informativa da disciplina Estágio Supervisionado — CC/UFPI (HTML, último commit em nov/2026)" /></a>
-<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-4.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
+<a href="https://github.com/guidesiderio/banco-de-horas-intranet"><img src="profile/projeto-3.svg" width="49%" alt="banco-de-horas-intranet: Recalcula o banco de horas de estagiário do TJ-PI sem o limite diário de 5h da intranet. FastAPI, Playwright, Vercel Sandbox e Neon. (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-4.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em nov/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-5.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em mar/2026)" /></a>
+<a href="https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi"><img src="profile/projeto-5.svg" width="49%" alt="estagio-supervisionado-cc-ufpi: Landing page informativa da disciplina Estágio Supervisionado — CC/UFPI (HTML, último commit em nov/2026)" /></a>
+<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-6.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
 </p>
 
 <p align="center">
-<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: Python, HTML, CSS, JavaScript, SQL, Shell, PostgreSQL, Vercel, Docker, Pandas, pytest, AWS, BeautifulSoup, Django, FastAPI, HTTPX, Jupyter, LangChain, Matplotlib, NumPy, Playwright, Qlik Sense, Requests, SQLAlchemy, Streamlit" />
+<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: HTML, Python, CSS, JavaScript, SQL, TypeScript, Shell, PostgreSQL, pytest, Vercel, Apache Arrow, DuckDB, GitHub Actions, HTTPX, Pandas, React, Streamlit, Vite, BeautifulSoup, Docker, FastAPI, Jupyter, LangChain, Matplotlib, Neon, NumPy, OpenAI API, Playwright, Requests, SQLAlchemy" />
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 08/12/2026 banco-de-horas-intranet: AGENTS.md: projeto novo da Vercel e onde ficam os segredos; 08/12/2026 banco-de-horas-intranet: Senha cifrada com outra CHAVE_CIFRA não derruba o login; 08/12/2026 banco-de-horas-intranet: Licença MIT e imagens do README com o passo 3 novo; 08/12/2026 banco-de-horas-intranet: Prepara o repositório para ficar público: lote manual e cadastro fechado; 07/12/2026 banco-de-horas-intranet: Teste da intranet exige a página de login e repescagem reabre a conexão" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 12/12/2026 clima-teresina: Marca o projeto como concluído; 12/12/2026 clima-teresina: Registra a revisão de segredos e o repositório público (PRO-10); 12/12/2026 clima-teresina: Integra a estação convencional 82578 à análise e ao painel (PRO-8, PRO-9); 12/12/2026 panorama-justica-pi: Publica o painel pela integração Git da Vercel (Root Directory web); 12/12/2026 clima-teresina: Documenta os buracos da coleta horária (PRO-24)" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 810 contribuições no ano, 10 repositórios públicos, 6 linguagens, 19 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 758 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
