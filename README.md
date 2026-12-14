@@ -24,12 +24,12 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/estagio-supervisionado-cc-ufpi"><img src="profile/projeto-5.svg" width="49%" alt="estagio-supervisionado-cc-ufpi: Landing page informativa da disciplina Estágio Supervisionado — CC/UFPI (HTML, último commit em nov/2026)" /></a>
-<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-6.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
+<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-5.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
+<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-6.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em mar/2026)" /></a>
 </p>
 
 <p align="center">
-<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: HTML, Python, CSS, JavaScript, SQL, TypeScript, Shell, PostgreSQL, pytest, Vercel, Apache Arrow, DuckDB, GitHub Actions, HTTPX, Pandas, React, Streamlit, Vite, BeautifulSoup, Docker, FastAPI, Jupyter, LangChain, Matplotlib, Neon, NumPy, OpenAI API, Playwright, Requests, SQLAlchemy" />
+<img src="profile/tecnologias.svg" width="100%" alt="Tecnologias nos meus repositórios: Python, HTML, CSS, JavaScript, SQL, TypeScript, Shell, PostgreSQL, pytest, Apache Arrow, DuckDB, GitHub Actions, HTTPX, Pandas, React, Streamlit, Vercel, Vite, BeautifulSoup, Docker, FastAPI, Jupyter, LangChain, Matplotlib, Neon, NumPy, OpenAI API, Playwright, Requests, SQLAlchemy" />
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 758 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 738 contribuições no ano, 9 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
