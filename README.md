@@ -1,7 +1,7 @@
 <!-- Gerado por scripts/gerar_readme.py. Não edite à mão: o Action reescreve este arquivo todo dia. -->
 
 <p align="center">
-<img src="profile/cabecalho.svg" width="100%" alt="Guilherme Desidério. Engenheiro de Dados | SQL | Python | Airflow | Postgres | IA" />
+<img src="profile/cabecalho.svg" width="100%" alt="Guilherme Desidério. Estagiário de Dados & BI | Engenharia de Dados e IA | Teresina, Piauí | Aceito trabalho remoto" />
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 800 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 801 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
