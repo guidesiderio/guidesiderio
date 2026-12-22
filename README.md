@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-1.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-2.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-1.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-2.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
@@ -34,11 +34,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 22/12/2026 panorama-justica-pi: Deixa claro nos textos que os volumes são da amostra; 22/12/2026 maleta-digital-da-fiscalizacao: Corrige os tamanhos exibidos de cinco documentos; 22/12/2026 panorama-justica-pi: fix: descreve a amostra como sorteio mensal; 22/12/2026 Multi-agent-ACL: fix: usa o SDK oficial da Tavily e ignora os segredos do Streamlit; 22/12/2026 maleta-digital-da-fiscalizacao: fix: faz o modo offline e as fontes funcionarem com a CSP de produção" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 22/12/2026 maleta-digital-da-fiscalizacao: Corrige os tamanhos exibidos de cinco documentos; 22/12/2026 panorama-justica-pi: Deixa claro nos textos que os volumes são da amostra; 22/12/2026 panorama-justica-pi: fix: descreve a amostra como sorteio mensal; 22/12/2026 Multi-agent-ACL: fix: usa o SDK oficial da Tavily e ignora os segredos do Streamlit; 22/12/2026 maleta-digital-da-fiscalizacao: fix: faz o modo offline e as fontes funcionarem com a CSP de produção" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 801 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 806 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
