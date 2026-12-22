@@ -14,18 +14,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/retrospectiva-spotify"><img src="profile/projeto-1.svg" width="49%" alt="retrospectiva-spotify: Retrospectiva do Spotify de todos os anos (Python, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/clima-teresina"><img src="profile/projeto-2.svg" width="49%" alt="clima-teresina: Clima de Teresina: histórico do INMET mais coleta contínua (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-1.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-2.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-3.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/banco-de-horas-intranet"><img src="profile/projeto-4.svg" width="49%" alt="banco-de-horas-intranet: Recalcula o banco de horas de estagiário do TJ-PI sem o limite diário de 5h da intranet. FastAPI, Playwright, Vercel Sandbox e Neon. (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-3.svg" width="49%" alt="Multi-agent-ACL: Planejador de casamentos com três agentes de IA: LangChain, busca na web pela Tavily e interface em Streamlit (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/retrospectiva-spotify"><img src="profile/projeto-4.svg" width="49%" alt="retrospectiva-spotify: Retrospectiva do Spotify de todos os anos (Python, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-5.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em nov/2026)" /></a>
-<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-6.svg" width="49%" alt="Multi-agent-ACL: Projeto de estudo/portfólio que implementa um sistema multiagente com LangChain para planejamento de casamentos. (Python, último commit em set/2026)" /></a>
+<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-5.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/clima-teresina"><img src="profile/projeto-6.svg" width="49%" alt="clima-teresina: Clima de Teresina: histórico do INMET mais coleta contínua (Python, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
@@ -33,11 +33,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 22/12/2026 retrospectiva-spotify: Encerra o projeto sem gêneros e omite a faixa quando não há dados; 21/12/2026 retrospectiva-spotify: Anota nas pendências a busca de gêneros interrompida; 21/12/2026 retrospectiva-spotify: Faixa Você × Wrapped fala do dono quando o site tem titular; 21/12/2026 retrospectiva-spotify: Registra a publicação da retrospectiva real (PRO-70); 21/12/2026 retrospectiva-spotify: Adiciona o comando publicar e o titular no site (PRO-70)" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 22/12/2026 panorama-justica-pi: Deixa claro nos textos que os volumes são da amostra; 22/12/2026 maleta-digital-da-fiscalizacao: Corrige os tamanhos exibidos de cinco documentos; 22/12/2026 panorama-justica-pi: fix: descreve a amostra como sorteio mensal; 22/12/2026 Multi-agent-ACL: fix: usa o SDK oficial da Tavily e ignora os segredos do Streamlit; 22/12/2026 maleta-digital-da-fiscalizacao: fix: faz o modo offline e as fontes funcionarem com a CSP de produção" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 782 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 800 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
