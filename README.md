@@ -33,11 +33,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 21/12/2026 retrospectiva-spotify: Anota nas pendências a busca de gêneros interrompida; 21/12/2026 retrospectiva-spotify: Faixa Você × Wrapped fala do dono quando o site tem titular; 21/12/2026 retrospectiva-spotify: Registra a publicação da retrospectiva real (PRO-70); 21/12/2026 retrospectiva-spotify: Adiciona o comando publicar e o titular no site (PRO-70); 21/12/2026 retrospectiva-spotify: Marca o projeto como concluído" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 22/12/2026 retrospectiva-spotify: Encerra o projeto sem gêneros e omite a faixa quando não há dados; 21/12/2026 retrospectiva-spotify: Anota nas pendências a busca de gêneros interrompida; 21/12/2026 retrospectiva-spotify: Faixa Você × Wrapped fala do dono quando o site tem titular; 21/12/2026 retrospectiva-spotify: Registra a publicação da retrospectiva real (PRO-70); 21/12/2026 retrospectiva-spotify: Adiciona o comando publicar e o titular no site (PRO-70)" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 774 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 782 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
