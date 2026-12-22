@@ -1,8 +1,9 @@
 """Gera o README do perfil a partir dos dados públicos do GitHub.
 
 Nada aqui é escrito à mão: nome, bio, links, projetos, tecnologias e commits
-vêm da API do GitHub. Para mudar a apresentação, edite a bio do perfil; para
-um projeto aparecer, basta ele ser público e ter commit nos últimos 12 meses.
+vêm da API do GitHub (só o endereço do site é fixo, em SITE). Para mudar a
+apresentação, edite a bio do perfil; para um projeto aparecer, basta ele ser
+público e ter commit nos últimos 12 meses.
 
 Uso: GITHUB_TOKEN=... python scripts/gerar_readme.py [usuario]
 Dependências: fonttools e brotli (para embutir as fontes nos SVGs).
@@ -31,6 +32,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"
 FUSO = timezone(timedelta(hours=-3))  # Teresina, sem horário de verão
 RAIZ = Path(__file__).resolve().parent.parent
+SITE = "https://guidesiderio.github.io/"  # primeiro botão do perfil
 
 MAX_PROJETOS = 6
 JANELA_PROJETOS = timedelta(days=365)
@@ -311,14 +313,15 @@ def montar_readme() -> str:
     detalhes = [x for x in (perfil.get("location"), perfil.get("company")) if x]
     visual.cabecalho(pasta / "cabecalho.svg", nome, bio, detalhes)
 
-    links = []
+    links = [("Site", SITE)]
     blog = (perfil.get("blog") or "").strip()
     if blog:
         if not blog.startswith("http"):
             blog = "https://" + blog
-        links.append(("LinkedIn" if "linkedin.com" in blog else "Site", blog))
+        if blog.rstrip("/") != SITE.rstrip("/"):
+            links.append(("LinkedIn" if "linkedin.com" in blog else "Site", blog))
     for conta in chamar(f"/users/{USUARIO}/social_accounts") or []:
-        if conta["url"].rstrip("/") != blog.rstrip("/"):
+        if conta["url"].rstrip("/") not in (blog.rstrip("/"), SITE.rstrip("/")):
             links.append((conta["provider"].capitalize(), conta["url"]))
     if perfil.get("email"):
         links.append(("E-mail", f"mailto:{perfil['email']}"))

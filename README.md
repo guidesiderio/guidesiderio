@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/guidesiderio/"><img src="profile/link-1.svg" height="44" alt="LinkedIn" /></a>
-<a href="mailto:guilhermedesiderio23@gmail.com"><img src="profile/link-2.svg" height="44" alt="E-mail" /></a>
+<a href="https://guidesiderio.github.io/"><img src="profile/link-1.svg" height="44" alt="Site" /></a>
+<a href="https://www.linkedin.com/in/guidesiderio/"><img src="profile/link-2.svg" height="44" alt="LinkedIn" /></a>
+<a href="mailto:guilhermedesiderio23@gmail.com"><img src="profile/link-3.svg" height="44" alt="E-mail" /></a>
 </p>
 
 <p align="center">
