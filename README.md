@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-1.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-2.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-1.svg" width="49%" alt="Multi-agent-ACL: Planejador de casamentos com três agentes de IA: LangChain, busca na web pela Tavily e interface em Streamlit (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-2.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/Multi-agent-ACL"><img src="profile/projeto-3.svg" width="49%" alt="Multi-agent-ACL: Planejador de casamentos com três agentes de IA: LangChain, busca na web pela Tavily e interface em Streamlit (Python, último commit em dez/2026)" /></a>
-<a href="https://github.com/guidesiderio/retrospectiva-spotify"><img src="profile/projeto-4.svg" width="49%" alt="retrospectiva-spotify: Retrospectiva do Spotify de todos os anos (Python, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/maleta-digital-da-fiscalizacao"><img src="profile/projeto-3.svg" width="49%" alt="maleta-digital-da-fiscalizacao: Acervo digital de documentos oficiais da PRAD/UFPI para fiscais e gestores de contratos (CSS, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/panorama-justica-pi"><img src="profile/projeto-4.svg" width="49%" alt="panorama-justica-pi: Panorama da Justiça do Piauí com dados públicos (Python, último commit em dez/2026)" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio/docker-data-project"><img src="profile/projeto-5.svg" width="49%" alt="docker-data-project: Projeto de ETL com Python, Pandas, PostgreSQL e Docker simulando fluxo de dados de vendas (Jupyter Notebook, último commit em dez/2026)" /></a>
+<a href="https://github.com/guidesiderio/retrospectiva-spotify"><img src="profile/projeto-5.svg" width="49%" alt="retrospectiva-spotify: Retrospectiva do Spotify de todos os anos (Python, último commit em dez/2026)" /></a>
 <a href="https://github.com/guidesiderio/clima-teresina"><img src="profile/projeto-6.svg" width="49%" alt="clima-teresina: Clima de Teresina: histórico do INMET mais coleta contínua (Python, último commit em dez/2026)" /></a>
 </p>
 
@@ -34,11 +34,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 22/12/2026 maleta-digital-da-fiscalizacao: Corrige os tamanhos exibidos de cinco documentos; 22/12/2026 panorama-justica-pi: Deixa claro nos textos que os volumes são da amostra; 22/12/2026 panorama-justica-pi: fix: descreve a amostra como sorteio mensal; 22/12/2026 Multi-agent-ACL: fix: usa o SDK oficial da Tavily e ignora os segredos do Streamlit; 22/12/2026 maleta-digital-da-fiscalizacao: fix: faz o modo offline e as fontes funcionarem com a CSP de produção" /></a>
+<a href="https://github.com/guidesiderio?tab=repositories"><img src="profile/commits.svg" width="100%" alt="Últimos commits públicos: 23/12/2026 Multi-agent-ACL: fix: atualiza langgraph para 1.2.14 por alerta de segurança; 23/12/2026 docker-data-project: fix: torna a carga atômica e escapa credenciais na URL; 23/12/2026 Multi-agent-ACL: fix: atualiza dependências com falha e confere chaves no terminal; 22/12/2026 maleta-digital-da-fiscalizacao: Corrige os tamanhos exibidos de cinco documentos; 22/12/2026 panorama-justica-pi: Deixa claro nos textos que os volumes são da amostra" /></a>
 </p>
 
 <p align="center">
-<img src="profile/numeros.svg" width="100%" alt="Em números: 807 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
+<img src="profile/numeros.svg" width="100%" alt="Em números: 860 contribuições no ano, 10 repositórios públicos, 7 linguagens, 23 ferramentas" />
 </p>
 
 <p align="center">
